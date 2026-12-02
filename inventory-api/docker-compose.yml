@@ -1,0 +1,47 @@
+services:
+  MariaDB:
+    image: mariadb:12.3-noble
+    container_name: MariaDB
+    env_file: .env
+    ports:
+      - "3306:3306"
+    volumes:
+      - mdb_data:/var/lib/mysql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      start_period: 30s
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped
+
+
+  memcached:
+    image: memcached:alpine
+    container_name: memcached
+    command: ["-m", "64"]
+    restart: unless-stopped
+
+
+  app:
+    image: node:24-alpine
+    container_name: Inventory
+    working_dir: /app
+    env_file: .env
+    command: sh -c "npm install && node /app/server.js"
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./app:/app
+      - /app/node_modules  
+    depends_on:
+      MariaDB:
+        condition: service_healthy
+      memcached:
+        condition: service_started
+    restart: unless-stopped
+
+volumes:
+  mdb_data:
+  

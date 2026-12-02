@@ -1,0 +1,31 @@
+Inventory  | 
+Inventory  | added 85 packages, and audited 86 packages in 2s
+Inventory  | 
+Inventory  | 22 packages are looking for funding
+Inventory  |   run `npm fund` for details
+Inventory  | 
+Inventory  | found 0 vulnerabilities
+Inventory  | npm notice
+Inventory  | npm notice New major version of npm available! 11.21.3 -> 12.2.3
+Inventory  | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+Inventory  | npm notice To update run: npm install -g npm@12.2.3
+Inventory  | npm notice
+Inventory  | Inventory API listening on port 3000
+Inventory  | {"timestamp":"2026-12-02T11:31:19.821Z","method":"GET","path":"/api/products","status":200,"duration_ms":42}
+Inventory  | {"timestamp":"2026-12-02T11:53:51.616Z","method":"GET","path":"/api/products/1","status":200,"duration_ms":16}
+Inventory  | {"timestamp":"2026-12-02T11:53:55.611Z","method":"POST","path":"/api/products","status":201,"duration_ms":5}
+Inventory  | {"timestamp":"2026-12-02T11:54:04.796Z","method":"GET","path":"/api/stats","status":200,"duration_ms":5}
+Inventory  | {"timestamp":"2026-12-02T11:54:13.670Z","method":"GET","path":"/api/products","status":200,"duration_ms":9}
+Inventory  | {"timestamp":"2026-12-02T11:54:13.700Z","method":"GET","path":"/api/products","status":200,"duration_ms":1}
+Inventory  | {"timestamp":"2026-12-02T11:59:20.271Z","method":"GET","path":"/health","status":200,"duration_ms":7}
+Inventory  | {"timestamp":"2026-12-02T11:59:47.098Z","method":"GET","path":"/health","status":200,"duration_ms":4}
+Inventory  | Shutting down...
+Inventory  | 
+Inventory  | up to date, audited 86 packages in 799ms
+Inventory  | 
+Inventory  | 22 packages are looking for funding
+Inventory  |   run `npm fund` for details
+Inventory  | 
+Inventory  | found 0 vulnerabilities
+Inventory  | Inventory API listening on port 3000
+Inventory  | {"timestamp":"2026-12-02T12:01:16.900Z","method":"GET","path":"/health","status":200,"duration_ms":44}
